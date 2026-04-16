@@ -1,0 +1,65 @@
+{
+  "email": "Mariia@gmail.com",
+  "avatar": "/src/assets/img/avatars/avatar-maria-profile.jpg",
+  "name": "Мария",
+  "birthDate": "1995-10-28",
+  "gender": "female",
+  "city": "Москва",
+  "aboutMe": "Люблю учиться новому, особенно если это можно делать за чаем и в пижаме. Всегда готова пообщаться и обменяться чем‑то интересным!",
+  "teachingSkills": [
+    {
+      "category": "Технологии",
+      "subcategory": "Анализ данных",
+      "skillName": "Data Science",
+      "id": 13
+    },
+    {
+      "category": "Бизнес и карьера",
+      "subcategory": "Продажи и переговоры",
+      "skillName": "Техники убеждения",
+      "id": 14
+    }
+  ],
+  "learningSkills": [
+    {
+      "category": "Здоровье и лайфстайл",
+      "subcategory": "Ментальное здоровье"
+    },
+    {
+      "category": "Дом и уют",
+      "subcategory": "Уборка и организация"
+    }
+  ],
+  "likes": 0,
+  "id": "16",
+  "notifications": [
+    {
+      "id": "1",
+      "title": "Николай принял ваш обмен",
+      "description": "Перейдите в профиль, чтобы обсудить детали",
+      "date": "2025-08-01T12:00:00Z",
+      "viewed": false
+    },
+    {
+      "id": "2",
+      "title": "Татьяна предлагает вам обмен",
+      "description": "Примите обмен, чтобы обсудить детали",
+      "date": "2025-08-01T10:30:00Z",
+      "viewed": false
+    },
+    {
+      "id": "3",
+      "title": "Олег принял ваш обмен",
+      "description": "Примите обмен, чтобы обсудить детали",
+      "date": "2025-07-31T12:00:00Z",
+      "viewed": true
+    },
+    {
+      "id": "4",
+      "title": "Игорь предлагает вам обмен",
+      "description": "Перейдите в профиль, чтобы обсудить детали",
+      "date": "2025-05-23T10:30:00Z",
+      "viewed": true
+    }
+  ]
+}
